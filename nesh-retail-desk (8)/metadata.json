@@ -1,0 +1,7 @@
+{
+  "name": "Nesh Retail Desk",
+  "description": "A desktop-based retail management and repair tracking system for mobile and vape shops. It manages stock, sales, purchases, repairs, and customer data with barcode integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
